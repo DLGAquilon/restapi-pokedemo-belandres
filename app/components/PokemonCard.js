@@ -34,7 +34,7 @@ export default function PokemonCard({ pokemon }) {
 
       <button
         onClick={() => setShowStats(!showStats)}
-        className="mt-2 px-3 py-1 bg-blue-600 border-2 border-white text-white rounded w-full font-subtext"
+        className="mt-2 px-3 py-1 bg-blue-600 hover:bg-blue-800 border-2 border-white text-white rounded w-full font-subtext transition-colors duration-200 shadow-sm"
       >
         {showStats ? "Hide Stats" : "Show Stats"}
       </button>
