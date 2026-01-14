@@ -1,7 +1,7 @@
 import Navbar from "./components/Navbar";
 import ClientWrapper from "./components/ClientWrapper";
 
-async function fetchPokemon(limit = 20) {
+async function fetchPokemon(limit = 500) {
   const res = await fetch(`https://pokeapi.co/api/v2/pokemon?limit=${limit}`);
   const list = await res.json();
 
@@ -16,7 +16,7 @@ async function fetchPokemon(limit = 20) {
 }
 
 export default async function Page() {
-  const data = await fetchPokemon(20);
+  const data = await fetchPokemon(500);
 
   return (
     <main className="p-6 space-y-6">
