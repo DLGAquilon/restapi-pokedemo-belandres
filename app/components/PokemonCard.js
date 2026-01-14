@@ -11,7 +11,7 @@ export default function PokemonCard({ pokemon }) {
     return "bg-green-500";
   };
   return (
-    <div className="border rounded shadow p-4 bg-white">
+    <div className="border rounded shadow-md p-4 bg-white hover:-translate-y-2 hover:shadow-xl transition-all duration-300 ease-in-out cursor-pointer">
       <img src={pokemon.sprites.front_default} className="h-24 mx-auto" />
 
       <h3 className="text-lg font-semibold text-center capitalize">
